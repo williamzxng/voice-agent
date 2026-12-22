@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice Agent · Interactive demo</title>
+  <meta name="description" content="Hear a voice agent work through a calculation, ask for permission and convert currencies. Three scripted audio examples by William Zeng.">
+  <link rel="icon" href="./orb.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1><svg width="29" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 12v6m6-12v18m6-21v24m6-20v16m6-11v6" stroke="#db2777" stroke-width="3.6" stroke-linecap="round"/></svg>Voice Agent</h1>
+    <a class="source" href="https://github.com/williamzxng/voice-agent">View on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="picker" role="group" aria-label="Choose an audio example">
+      <button data-sample="compound" aria-pressed="true">Calculator</button>
+      <button data-sample="weather" aria-pressed="false">Weather</button>
+      <button data-sample="largeAmount" aria-pressed="false">Currency</button>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <div class="wave"></div><img src="./orb.svg" alt=""><div class="wave"></div>
+    </div>
+    <p id="status" role="status">Audio demo</p>
+    <button id="play"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 1 Q2 0 3 0.5 L15 7 Q16 8 15 9 L3 15.5 Q2 16 2 15 Z"/></svg><span>Play conversation</span></button>
+    <div id="decision" hidden>
+      <button id="deny">Decline</button>
+      <button id="allow">Allow once</button>
+    </div>
+    <p class="disclosure">Scripted demo · AI-generated voices · No microphone</p>
+    <section aria-label="Conversation transcript">
+      <div id="question"><h2>Speaker</h2><p></p></div>
+      <div id="tool"><h2>Calculator</h2><p></p></div>
+      <div id="reply"><h2>Assistant</h2><p></p></div>
+    </section>
+    <noscript>Enable JavaScript to play the audio examples.</noscript>
+  </main>
+  <footer>Want to use your microphone? <a href="https://github.com/williamzxng/voice-agent#run-locally">Run locally ↗</a></footer>
+</body>
+</html>

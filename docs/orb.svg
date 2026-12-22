@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 400 400">
+  <defs>
+    <clipPath id="sphere"><circle cx="200" cy="200" r="198"/></clipPath>
+    <radialGradient id="glass" cx=".34" cy=".22" r=".82">
+      <stop stop-color="#fff8fa"/><stop offset=".22" stop-color="#ffddec"/>
+      <stop offset=".47" stop-color="#ff98bf"/><stop offset=".75" stop-color="#ff508f"/>
+      <stop offset=".91" stop-color="#f62785"/><stop offset="1" stop-color="#ff9edd"/>
+    </radialGradient>
+    <linearGradient id="pearl" x1=".1" y1=".3" x2=".83" y2=".63">
+      <stop stop-color="#fff"/><stop offset=".4" stop-color="#ffbacf"/>
+      <stop offset=".76" stop-color="#fff3de"/><stop offset="1" stop-color="#ff98e5"/>
+    </linearGradient>
+    <linearGradient id="rose" x1=".3" y1="0" x2=".4" y2="1">
+      <stop stop-color="#fff" stop-opacity=".96"/><stop offset=".13" stop-color="#ffb9d6" stop-opacity=".7"/>
+      <stop offset=".48" stop-color="#ff378d" stop-opacity=".34"/><stop offset="1" stop-color="#df0974" stop-opacity=".97"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2=".87" y2=".38">
+      <stop stop-color="#ff5ac5" stop-opacity=".45"/><stop offset=".32" stop-color="#ef0071"/>
+      <stop offset=".62" stop-color="#ff88b4"/><stop offset=".82" stop-color="#ffe7e2"/>
+      <stop offset="1" stop-color="#fff0fc"/>
+    </linearGradient>
+    <radialGradient id="rim">
+      <stop offset=".7" stop-color="#ffe9ff" stop-opacity="0"/>
+      <stop offset=".91" stop-color="#ffbddd" stop-opacity=".34"/>
+      <stop offset=".963" stop-color="#fff" stop-opacity=".65"/>
+      <stop offset=".984" stop-color="#ff9bd0" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ffdbed" stop-opacity=".9"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <path id="wave" d="M-10 238C87 338 144 285 214 194S356 83 413 157"/>
+    <g id="threads" fill="none" stroke="white" stroke-width="1">
+      <use xlink:href="#wave"/><use xlink:href="#wave" y="4"/><use xlink:href="#wave" y="8"/>
+      <use xlink:href="#wave" y="12"/><use xlink:href="#wave" y="16"/>
+    </g>
+  </defs>
+  <g clip-path="url(#sphere)">
+    <circle cx="200" cy="200" r="198" fill="url(#glass)"/>
+    <g filter="url(#blur)">
+      <path d="M-20 184Q79 -22 190 116T417 83L400 245L0 290Z" fill="url(#pearl)"/>
+      <path d="M-6 136C106 68 161 254 246 213S350 25 418 110L410 285H-9Z" fill="url(#silk)"/>
+      <ellipse cx="333" cy="101" rx="60" ry="59" fill="#ff4790"/>
+    </g>
+    <path d="M-12 155C86 39 180 234 273 220S392 116 390 71L450 362L-30 348Z" fill="url(#rose)" filter="url(#soft)"/>
+    <path d="M-10 238C87 338 144 285 214 194S356 83 413 157V400H-10Z" fill="url(#silk)" filter="url(#soft)"/>
+    <use xlink:href="#threads" opacity=".38"/>
+    <use xlink:href="#threads" opacity=".22" y="20"/>
+    <use xlink:href="#threads" opacity=".14" y="40"/>
+    <path d="M-16 195C66 98 163 222 234 250S373 264 421 177L404 405H0Z" fill="url(#rose)"/>
+    <g filter="url(#blur)">
+      <path d="M-4 198C69 132 144 230 233 260S378 255 411 178" stroke="url(#pearl)" stroke-width="27" fill="none"/>
+      <path d="M0 330Q93 383 225 298T420 266L369 389L64 412Z" fill="#ff87cb"/>
+      <path d="M40 315C135 384 268 370 365 269C278 410 166 416 40 315" fill="#fff8fa"/>
+    </g>
+    <path d="M-5 208C97 58 248 402 406 194" fill="none" stroke="#fff6ed" stroke-width="3" opacity=".72"/>
+    <path d="M23 287C133 391 288 274 377 283C293 286 133 411 23 287" fill="#ffe7fd" opacity=".73" filter="url(#soft)"/>
+    <circle cx="200" cy="200" r="198" fill="url(#rim)"/>
+    <g filter="url(#soft)" fill="#fff">
+      <ellipse cx="106" cy="69" rx="67" ry="22" transform="rotate(-34 106 69)" opacity=".85"/>
+      <path d="M306 55Q401 130 369 249Q392 142 306 55" opacity=".94"/>
+      <path d="M27 223C44 316 102 377 204 379Q49 379 27 223"/>
+    </g>
+    <path d="M29 153C48 73 121 18 215 19Q76 24 29 153" fill="#fff"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+{
+  "name": "voice-agent",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start -H 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "eval:generate": "node --env-file=.env.local evals/generate.mjs",
+    "eval:stt": "node evals/transcribe.mjs",
+    "eval:prepare": "node evals/prepare.mjs",
+    "eval:clean": "node -e \"require('node:fs').rmSync('public/voice-eval',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "lucide-react": "1.94.0",
+    "next": "16.5.3",
+    "openai": "7.77.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.35",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "type": "module"
+}

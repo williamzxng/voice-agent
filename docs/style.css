@@ -1,0 +1,84 @@
+@font-face {
+  font-family: DM;
+  src: url("./dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body {
+  --accent: #db2777;
+  --muted: #825166;
+  margin: 0;
+  min-height: 100svh;
+  padding: clamp(20px, 4vh, 42px) 5vw 24px;
+  background: radial-gradient(ellipse at 50% 32%, #ffdaea, transparent 61%), #fdf2f8;
+  color: #500724;
+  font: 16px/1.5 DM, sans-serif;
+}
+header, h1, .scene, .picker, .wave, button, #decision {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+header { justify-content: space-between; margin: 0 auto; max-width: 1350px }
+h1, h2, p { margin: 0 }
+h1 { gap: 10px; font-size: 23px; letter-spacing: -.045em }
+button, a { font: inherit; font-weight: 600; color: inherit; cursor: pointer }
+button { background: transparent; border: 0; border-radius: 50px; padding: 10px 20px }
+button:focus-visible, a:focus-visible { outline: 3px solid #b51563; outline-offset: 4px }
+a { text-underline-offset: 3px }
+.source { border: 1px solid #f3ccdf; border-radius: 40px; background: #ffffff94; padding: 8px 16px; font-size: 14px; text-decoration: none }
+.source span { margin-left: 4px; font-size: 16px }
+main, footer { text-align: center }
+.picker { width: fit-content; margin: clamp(15px, 3vh, 48px) auto 0; padding: 4px; background: #f7d6e7a6; border-radius: 40px }
+.picker button { font-size: 14px; color: #784059 }
+.source:hover, .picker button:hover { background: #fff9 }
+.picker [aria-pressed=true] { background: white; color: #ad1759; box-shadow: 0 2px 8px #8e154114 }
+.scene { gap: 2.7vw; margin: clamp(24px, 4.5vh, 55px) auto 20px }
+.scene img { width: clamp(150px, 25vh, 260px); filter: drop-shadow(0 16px 24px #dc23782b) }
+.wave { gap: clamp(2px, .26vw, 5px); height: min(13vh, 110px); width: min(25vw, 296px) }
+.wave:last-child { transform: scaleX(-1) }
+.wave i { flex: 1; max-width: 4px; border-radius: 5px; background: #f478ae }
+.playing .wave i { animation: wave .64s ease-in-out infinite alternate }
+.playing img { animation: pulse .9s ease-in-out infinite alternate }
+@keyframes wave { from { transform: scaleY(.54) } to { transform: scaleY(1.55) } }
+@keyframes pulse { to { transform: scale(1.04) } }
+#status { font-size: 15px; font-weight: 600; color: #a01a55; margin-bottom: 14px }
+#play, #allow, #deny { background: var(--accent); color: white; min-height: 50px; box-shadow: 0 6px 14px #db277727 }
+#play { margin: auto; width: 220px; gap: 11px }
+#play:hover, #allow:hover { background: #c21865 }
+#decision { gap: 10px }
+#deny { color: #500724; background: white }
+.disclosure, footer { color: var(--muted); font-size: 13px; margin: 14px 0 0 }
+section {
+  background: #ffffffbd;
+  border: 1px solid white;
+  border-radius: 24px;
+  text-align: left;
+  width: min(100%, 690px);
+  margin: clamp(22px, 4vh, 48px) auto 0;
+  padding: 12px;
+  box-shadow: 0 10px 38px #8f0e4509;
+}
+section div { display: grid; grid-template-columns: 105px 1fr; padding: 13px 15px; border-radius: 14px; font-size: 15px }
+h2 { font-size: 14px; padding-top: 1px; font-weight: 650; color: var(--muted) }
+#tool { background: #fce7f3; font-variant-numeric: tabular-nums; font-weight: 550 }
+#tool h2, .active h2 { color: #b4165f }
+.active { background: #fff; box-shadow: inset 3px 0 #db2777 }
+footer { margin-top: 24px }
+@media (max-width: 600px) {
+  h1 { font-size: 19px; gap: 6px }
+  .source { font-size: 12px; padding: 6px 10px }
+  .picker { margin-top: 28px; width: 100%; max-width: 360px }
+  .picker button { flex: 1; padding: 10px 4px; font-size: 13px }
+  .scene img { width: min(44vw, 180px) }
+  .wave { width: 18vw }
+  .wave i:nth-child(even) { display: none }
+  section div { display: block; padding: 10px 12px }
+  h2 { margin-bottom: 4px }
+  .disclosure { font-size: 12px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .playing .wave i, .playing img { animation: none }
+}
