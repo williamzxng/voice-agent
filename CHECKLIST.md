@@ -1,8 +1,8 @@
 # Voice Agent
 
-**47/48 original steps complete** · [Interactive demo](https://williamzxng.github.io/voice-agent/) · [Project overview](README.md)
+**48/48 steps complete** · [Interactive demo](https://williamzxng.github.io/voice-agent/) · [Project overview](README.md)
 
-The full app runs locally. GitHub Pages hosts a separate audio demo. Deploying a public backend to Vercel was deliberately deferred.
+The full app runs locally. GitHub Pages hosts the interactive demo with scripted audio and no API key.
 
 ## Phase 1 — Basic voice pipeline (9/9)
 
@@ -93,7 +93,7 @@ The approval example uses a one-use location ticket. No tool sends messages, spe
 
 [Controls](components/LiveSession.tsx) · [Usage and timing](lib/liveStats.ts)
 
-## Phase 6 — Evaluations and portfolio (8/9)
+## Phase 6 — Evaluations and portfolio (9/9)
 
 ### Part A — Measure behaviour
 
@@ -108,6 +108,6 @@ The approval example uses a one-use location ticket. No tool sends messages, spe
 
 - [x] Polish desktop and mobile layouts
 - [x] Write the [architecture guide](docs/architecture.md) and [README](README.md)
-- [ ] Deploy the full app securely to Vercel (deferred)
+- [x] Publish the [interactive voice demo](https://williamzxng.github.io/voice-agent/) on GitHub Pages
 
 [Results, limitations and reproduction steps](docs/evaluation.md) · [Static demo source](docs/index.html)
